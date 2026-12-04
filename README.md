@@ -1,17 +1,32 @@
 <h1 align="center">Olá, eu sou o Eduardo Serpa 👋</h1>
 
 <p align="center">
-  Desenvolvedor Full Stack apaixonado por tecnologia, aprendizado contínuo e por criar soluções que resolvem problemas reais.
+  Desenvolvedor Full Stack | Tecnologia para a saúde pública 🏥
 </p>
 
 ---
 
 ## 🧑‍💻 Sobre mim
 
-- 💼 Atuo profissionalmente como desenvolvedor de software
-- 🌐 Construo aplicações web completas, do banco de dados à interface
-- 🌱 Sempre estudando novas tecnologias e boas práticas
-- 🎯 Foco em código limpo, organizado e bem documentado
+Minha trajetória começou no **suporte e na implantação de sistemas hospitalares na rede municipal de saúde**, com prontuário eletrônico e sistemas de apoio aos setores. Acompanhar de perto a rotina das unidades me mostrou o quanto a tecnologia pode facilitar o trabalho de quem cuida das pessoas.
+
+Hoje atuo como **programador no Super Centro Carioca de Saúde, na Zona Oeste do Rio de Janeiro**. Lá eu desenvolvo sistemas e painéis de BI que apoiam a gestão da unidade e tornam os processos internos mais simples e eficientes.
+
+---
+
+## 🚀 O que eu faço
+
+- 🏥 Sistemas web para a gestão de unidades de saúde
+- 📊 Painéis de BI e indicadores para apoiar a tomada de decisão
+- ⚙️ Automação e melhoria de processos internos
+- 🛠️ Suporte e implantação de sistemas hospitalares
+
+---
+
+## 💡 Destaques
+
+- **Plataforma de gestão da unidade**: sistema para acompanhar indicadores e processos da unidade de saúde, com front-end em React e back-end em Node.js e PostgreSQL.
+- **Projeto pessoal em saúde digital**: solução em desenvolvimento, voltada a facilitar o cuidado e o dia a dia dos profissionais de saúde.
 
 ---
 
